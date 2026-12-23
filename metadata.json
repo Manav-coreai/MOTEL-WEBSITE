@@ -1,0 +1,6 @@
+{
+  "name": "Pinehaven Hotel & Motor Lodge",
+  "description": "A modern boutique hotel and revitalized roadside motel showcasing suites, event spaces, dining, guest services, seasonal updates, and an interactive booking estimator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
